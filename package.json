@@ -1,0 +1,23 @@
+{
+  "name": "tg-crypto-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "/dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node dist/index.js",
+    "build": "tsc",
+    "start:dev": "tsc --watch",
+    "start:run": "tsc && node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "claude": "^0.1.1",
+    "git": "^0.1.5"
+  }
+}
